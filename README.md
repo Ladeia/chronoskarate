@@ -1,35 +1,24 @@
-# chronoskarate — Associação Chronos
+# Associação Chronos
 
-Site institucional da Associação Chronos de Karatê, em Aramari (Bahia), dedicado à apresentação das atividades esportivas, culturais e sociais, do impacto comunitário, de informações para contato, doações e editais.
-
-## Estado atual
-
-Site estático em HTML, CSS e JavaScript, publicado pelo GitHub Pages, com Bootstrap, jQuery e AOS. Uma nova versão está planejada; tecnologias, layout e requisitos ainda serão definidos.
+Site institucional estático da Associação Chronos, em Aramari (BA). Apresenta projetos, reconhecimentos, parceiros, documentos públicos, contato e doações.
 
 ## Estrutura
 
-| Caminho | Finalidade |
-| --- | --- |
-| `index.html` | Página institucional principal |
-| `documentos.html` | Editais e documentos |
-| `css/`, `js/` | Estilos, scripts e bibliotecas |
-| `images/`, `fonts/` | Recursos visuais |
-| `docs/` | Documentos públicos |
+- `index.html`: página principal.
+- `styles.css`: estilos responsivos.
+- `images/`: fotos, ilustrações e marcas usadas na página.
+- `documents/`: PDFs publicados na seção Documentos e editais.
 
 ## Executar localmente
 
-Na raiz do repositório, com Python 3 instalado:
+Na raiz do repositório:
 
 ```bash
-python -m http.server 8000
+python3 -m http.server 8000
 ```
 
-Abra http://localhost:8000. A versão atual não exige uma etapa de build.
+Abra `http://localhost:8000/`. Não há etapa de build nem dependências JavaScript. Os caminhos de recursos são relativos para funcionar também em uma URL de projeto do GitHub Pages.
 
-## Manutenção
+## Atualização
 
-- [Roadmap](ROADMAP.md): propostas para a nova versão.
-- [Contribuição](CONTRIBUTING.md): fluxo de trabalho e verificações.
-- [Instruções para agentes](AGENTS.md): contexto e limites de atuação da IA.
-
-Informações institucionais, indicadores, imagens e documentos devem ser confirmados com a associação antes da publicação. Não publique dados pessoais de participantes ou materiais não autorizados.
+Edite o HTML, os estilos e os arquivos correspondentes. Confira navegação, imagens, PDFs, responsividade e acessibilidade antes da publicação. Dados institucionais e imagens de participantes devem ser validados com a associação.
