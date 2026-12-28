@@ -1,27 +1,11 @@
-# Roadmap — nova versão
+# Manutenção do site
 
-Propostas para discussão; ainda não são requisitos aprovados nem funcionalidades concluídas.
+A versão institucional foi aprovada para substituir a página anterior. O site é estático e foi mantido sem dependências de build.
 
-## Preparação
+## Próximas verificações no domínio definitivo
 
-- [ ] Confirmar objetivos e públicos da associação.
-- [ ] Revisar modalidades, horários, contatos e indicadores com os responsáveis.
-- [ ] Confirmar fotos e documentos autorizados.
-- [ ] Definir identidade visual, arquitetura da informação e navegação.
-- [ ] Decidir tecnologia e estratégia de publicação, preservando a versão atual.
-
-## Nova versão (proposta)
-
-- [ ] Página inicial e apresentação institucional.
-- [ ] Atividades e canais de participação e inscrição.
-- [ ] Transparência: editais e documentos públicos.
-- [ ] Doações e contatos verificados.
-- [ ] Layout responsivo, acessibilidade, SEO e otimização de imagens.
-
-## Qualidade e lançamento
-
-- [ ] Validar links, recursos, navegação e acessibilidade.
-- [ ] Revisar conteúdo institucional e privacidade.
-- [ ] Avaliar testes automatizados e estratégia de prévia.
-- [ ] Obter aprovação antes da publicação.
-- [ ] Planejar manutenção e atualização de conteúdo.
+- Consolidar uma URL principal e configurar redirecionamentos/canônica.
+- Preparar metadados de compartilhamento, sitemap e dados estruturados da associação.
+- Revisar conteúdo e datas dos documentos e confirmar a distinção entre cinco projetos exibidos e quatro permanentes.
+- Medir desempenho real e acessibilidade em dispositivos móveis.
+- Validar a configuração do GitHub Pages e o domínio antes de integrar a branch de publicação.
